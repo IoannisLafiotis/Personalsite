@@ -1,28 +1,9 @@
 'use client'
-import Image from 'next/image'
-import Link from 'next/link'
-import React, { useEffect, useRef, useState } from 'react'
+import React, { useRef } from 'react'
 import { motion } from 'framer-motion'
-import StarRating from '../../shared/star-rating'
 
 function HeroSection() {
   const ref = useRef(null)
-   const [avatarList, setAvatarList] = useState<any>(null);
-
-  useEffect(() => {
-    const fetchData = async () => {
-      try {
-        const res = await fetch('/api/page-data')
-        if (!res.ok) throw new Error('Failed to fetch')
-        const data = await res.json()        
-        setAvatarList(data)
-      } catch (error) {
-        console.error('Error fetching services:', error)
-      }
-    }
-
-    fetchData()
-  }, [])
 
   const bottomAnimation = {
     initial: { y: '20%', opacity: 0 },
@@ -39,13 +20,16 @@ function HeroSection() {
               {...bottomAnimation}
               className='relative flex flex-col text-center items-center gap-4'>
               <h1 className='font-medium w-full'>
-                I'm Abhishek Choudhary, <br/>
+                I'm Ioannis Lafiotis, <br/>
                 <span className='instrument-font italic font-normal dark:text-white/70'>
                   {' '}
-                  a Frotned Developer
+                  a Full Stack Software Engineer
                 </span>
               </h1>
-              </motion.div>
+              <p className='max-w-3xl text-lg text-dark_black/70 dark:text-white/70 leading-relaxed'>
+                I design scalable backend systems, microservices architectures, and cloud-native platforms with Java, TypeScript, AWS, PostgreSQL, Kubernetes, and production-grade observability.
+              </p>
+            </motion.div>
           </div>
         </div>
       </div>

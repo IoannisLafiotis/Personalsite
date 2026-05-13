@@ -1,26 +1,16 @@
-import Image from 'next/image'
 import Slider from 'react-infinite-logo-slider'
+import TechnologyIcon from '../technology-icon'
 
 const SingleTech = ({ techIcons }: { techIcons: any }) => {
-  const { image, title, darkImg } = techIcons
+  const { title } = techIcons
 
   return (
     <Slider.Slide>
-      <div className='flex items-center'>
-        <Image
-          src={image}
-          alt={title}
-          height={50}
-          width={130}
-          className='dark:hidden swiper-logo-image h-10'
-        />
-        <Image
-          src={darkImg}
-          alt={title}
-          height={50}
-          width={130}
-          className='dark:block hidden swiper-logo-image h-10'
-        />
+      <div className='flex items-center gap-3'>
+        <TechnologyIcon title={title} className='size-10 shrink-0' />
+        <span className='text-sm font-medium whitespace-nowrap text-dark_black/70 dark:text-white/70'>
+          {title}
+        </span>
       </div>
     </Slider.Slide>
   )

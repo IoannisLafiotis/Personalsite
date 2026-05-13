@@ -9,7 +9,7 @@ import TechIcon from "./components/home/techIcons";
 import TechStack from "./components/home/tech-stacks";
 
 export const metadata: Metadata = {
-    title: "Abhishek Choudhary - Portfolio",
+    title: "Ioannis Lafiotis - Portfolio",
 };
 
 

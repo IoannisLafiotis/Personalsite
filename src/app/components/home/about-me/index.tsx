@@ -1,8 +1,7 @@
 'use client'
 import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
-import Image from "next/image";
-import { FaLinkedinIn, FaInstagram, FaGithub } from "react-icons/fa";
+import { FaEnvelope, FaGithub, FaLinkedinIn } from "react-icons/fa";
 
 
 function AboutMe() {
@@ -22,32 +21,40 @@ const isInView = useInView(ref, { once: true });
             <div className='grid md:grid-cols-2 gap-x-6 gap-y-8 justify-center'>
               <div className='flex items-center flex-col gap-6'>
                 <motion.div
-                  {...bottomAnimation(0)} className="relative"> 
-                   <Image
-                    src="/images/home/abhi-with-srk.png"
-                    alt="Bio Image"
-                    className="w-md object-cover rounded-2xl"
-                    width={400}
-                    height={600}
-                    />
+                  {...bottomAnimation(0)}
+                  className="w-full max-w-md rounded-2xl bg-dark_black text-white p-8 min-h-[420px] flex flex-col justify-between dark:bg-white/5">
+                  <div>
+                    <p className="text-white/60 dark:text-white/60 mb-4">Core Technologies</p>
+                    <div className="flex flex-wrap gap-3">
+                      {['Java', 'TypeScript', 'AWS', 'PostgreSQL', 'K8s', 'Microservices'].map((skill) => (
+                        <span key={skill} className="rounded-full border border-white/20 px-4 py-2 text-sm">
+                          {skill}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                  <div>
+                    <h4 className="text-white">Cologne, Germany</h4>
+                    <p className="mt-3 text-white/70">Backend-focused consultant building cloud-native platforms, automation, and observability for production systems.</p>
+                  </div>
                 </motion.div>
               </div>
               <motion.div
                   {...bottomAnimation(1)} className='flex flex-col justify-between max-w-xl text-left gap-11 xl:gap-16 border border-dark_black/10 p-6 2xl:p-10 rounded-2xl bg-pale-yellow'>
                 <h3 className='text-dark_black'>About <span className='instrument-font italic font-normal dark:text-black/70'>Me!</span></h3>
                 <p className='text-lg text-justify text-dark_black leading-relaxed'>
-                  Hi, I'm Abhishek, a Frontend Developer with practical experience in creating high-performance, scalable, and responsive web applications.
+                  Hi, I'm Ioannis, a Full Stack Software Engineer focused on scalable backend systems, microservices, and cloud-native infrastructure.
                   <br/><br/>
-                  Skilled in modern web technologies and frameworks, I actively broaden my expertise to remain ahead in the ever-evolving tech landscape. I excel in team-oriented settings and am always eager to take on new challenges.</p>
+                  I own system design, improve performance, and build production-ready observability across distributed platforms. My work emphasizes clean architecture, automation, and pragmatic engineering that makes systems easier to operate and extend.</p>
                    <div className="flex gap-4">
-                    <a href="https://github.com/Hell0WorldAgain" className="text-dark_black/60 dark:text-black/60 hover:text-sky-500 dark:hover:text-sky-400 text-2xl transition">
+                    <a href="https://github.com/ioannislafiotis" className="text-dark_black/60 dark:text-black/60 hover:text-sky-500 dark:hover:text-sky-400 text-2xl transition" aria-label="GitHub">
                       <FaGithub />
                     </a>
-                    <a href="https://www.linkedin.com/in/abhishek-choudhary-a63a40169/" className="text-dark_black/60 dark:text-black/60 hover:text-blue-700 dark:hover:text-blue-400 text-2xl transition">
+                    <a href="https://www.linkedin.com/in/ioannis-lafiotis" className="text-dark_black/60 dark:text-black/60 hover:text-blue-700 dark:hover:text-blue-400 text-2xl transition" aria-label="LinkedIn">
                       <FaLinkedinIn />
                     </a>
-                    <a href="https://www.instagram.com/_naadaan.parinda_/" className="text-dark_black/60 dark:text-black/60 hover:text-pink-600 dark:hover:text-pink-400 text-2xl transition">
-                      <FaInstagram />
+                    <a href="mailto:jannis.lafiotis@gmail.com" className="text-dark_black/60 dark:text-black/60 hover:text-green dark:hover:text-green text-2xl transition" aria-label="Email">
+                      <FaEnvelope />
                     </a>
                   </div>
               </motion.div>

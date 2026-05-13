@@ -59,7 +59,7 @@ function ContactForm() {
     }
     setLoader(true)
 
-    fetch('https://formsubmit.co/ajax/5bb07cd95ae94caca3e577757ceb8f75', {
+    fetch('https://formsubmit.co/ajax/jannis.lafiotis@gmail.com', {
       method: 'POST',
       headers: { 'Content-type': 'application/json' },
       body: JSON.stringify({
@@ -88,8 +88,8 @@ function ContactForm() {
         <div className='container relative z-10'>
           <div className='flex flex-col gap-10 md:gap-20'>
             <div className='relative flex flex-col text-center items-center'>
-              <h2 className='font-medium w-full max-w-32'>
-                Love to hear from you, Get in
+              <h2 className='font-medium w-full max-w-3xl'>
+                Let’s discuss scalable systems, consulting, or engineering roles. Get in
                 <span className='instrument-font italic font-normal dark:text-white/70'>
                   {' '}
                   touch
@@ -173,7 +173,7 @@ function ContactForm() {
                           required aria-live="polite"
                       >
                         <option value='' disabled hidden>Select your purpose</option>
-                        <option value='Hire'>Hire for fulltime/contact</option>
+                        <option value='Hire'>Hire for full-time/contract</option>
                         <option value='Collaborate'>Collaborate on a project</option>
                       </select>
                     {errors.purpose && <span className="text-red-500 text-xs">{errors.purpose}</span>}

@@ -1,8 +1,8 @@
 "use client";
-import Image from 'next/image'
 import { useEffect, useRef, useState } from 'react';
 import { motion, useInView } from 'framer-motion';
 import type { Variants } from 'framer-motion';
+import TechnologyIcon from '../technology-icon';
 
 function TechStack() {
   const [techStackList, settechStackList] = useState<any[]>([]);
@@ -26,10 +26,10 @@ function TechStack() {
   }, [])
 
   const languageIcons = techStackList.filter(item =>
-    ['React JS', 'Next JS', 'Tailwind CSS', 'PHP', 'JavaScript', 'TypeScript', 'HTML', 'CSS', 'GraphQL'].includes(item.title)
+    ['Java', 'TypeScript', 'JavaScript', 'Spring Boot', 'React', 'Next.js', 'PostgreSQL', 'Redis', 'Kafka'].includes(item.title)
   );
   const toolsIcons = techStackList.filter(item =>
-    ['GitHub', 'AWS', 'Google Cloud', 'Firebase', 'Postman API', 'Shopify', 'WordPress', 'VS Code'].includes(item.title)
+    ['AWS', 'Google Cloud', 'Docker', 'Kubernetes', 'Terraform', 'GitHub', 'Grafana', 'OpenTelemetry'].includes(item.title)
   );
  
 
@@ -62,7 +62,7 @@ const iconVariants: Variants = {
         </div>
         <div ref={ref} className="grid md:grid-cols-2 gap-x-6 gap-y-8">
           <div className="bg-pale-yellow dark:bg-white/5 rounded-2xl p-8 min-h-[350px] flex flex-col items-center shadow-md">
-            <h3 className="text-2xl font-bold mb-6 text-dark_black dark:text-white">Languages, & Libraries</h3>
+            <h3 className="text-2xl font-bold mb-6 text-dark_black dark:text-white">Languages & Backend</h3>
             <div className="grid grid-cols-3 gap-8 w-full justify-items-center">
               {languageIcons.map((item: any, idx: number) => (
                 <motion.div
@@ -74,26 +74,14 @@ const iconVariants: Variants = {
                   exit="exit"
                   className="flex flex-col items-center gap-2"
                 >
-                  <Image
-                    src={item.image}
-                    alt={item.title}
-                    width={48}
-                    height={48}
-                    className="object-contain dark:hidden"
-                  />
-                  <Image
-                    src={item.darkImg}
-                    alt={item.title}
-                    width={48}
-                    height={48}
-                    className="object-contain hidden dark:block"
-                  />
+                  <TechnologyIcon title={item.title} />
+                  <span className="text-sm text-center text-dark_black/70 dark:text-white/70">{item.title}</span>
                 </motion.div>
               ))}
             </div>
           </div>
           <div className="bg-blue-100 dark:bg-white/5 rounded-2xl p-8 min-h-[350px] flex flex-col items-center shadow-md">
-            <h3 className="text-2xl font-bold mb-6 text-dark_black dark:text-white">Tools & Platforms</h3>
+            <h3 className="text-2xl font-bold mb-6 text-dark_black dark:text-white">Cloud & Observability</h3>
             <div className="grid grid-cols-3 gap-8 w-full justify-items-center">
               {toolsIcons.map((item: any, idx: number) => (
                 <motion.div
@@ -105,20 +93,8 @@ const iconVariants: Variants = {
                   exit="exit"
                   className="flex flex-col items-center gap-2"
                 >
-                  <Image
-                    src={item.image}
-                    alt={item.title}
-                    width={48}
-                    height={48}
-                    className="object-contain dark:hidden"
-                  />
-                  <Image
-                    src={item.darkImg}
-                    alt={item.title}
-                    width={48}
-                    height={48}
-                    className="object-contain hidden dark:block"
-                  />
+                  <TechnologyIcon title={item.title} />
+                  <span className="text-sm text-center text-dark_black/70 dark:text-white/70">{item.title}</span>
                 </motion.div>
               ))}
             </div>

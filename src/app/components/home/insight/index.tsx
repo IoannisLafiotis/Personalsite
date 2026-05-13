@@ -35,7 +35,7 @@ function Insight() {
           <div className='flex flex-col  lg:gap-16 gap-5'>
             <div className='flex flex-col items-center justify-center text-center gap-3'>
               <h2 className='max-w-6xl'>
-                For me, development is more than writing code, it’s about creating meaningful, user-first solutions that solve real problems and inspire interaction.
+                I focus on systems that scale cleanly: observable services, decoupled architecture, automated delivery, and performance work that improves real production workflows.
               </h2>
               <div>
                 <h2>
@@ -65,14 +65,14 @@ function Insight() {
                   {inView ? <CountUp start={0} end={40} duration={3} /> : '0'}
                 </h2>
                 <p className='mt-2 text-dark_black/60 dark:text-white/60'>
-                  Total Projects Completed
+                  Production Systems
                 </p>
                 <div className='hidden md:block absolute right-0 top-1/2 transform -translate-y-1/2 h-28 w-px bg-dark_black/10 dark:bg-white/10' />
               </div>
               <div className='relative 2xl:px-24 px-16 md:py-8 py-4'>
                 <h2 className='2xl:text-9xl md:text-7xl text-5xl'>
                   <sup>+</sup>
-                  {inView ? <CountUp start={0} end={5} duration={3} /> : '0'}
+                  {inView ? <CountUp start={0} end={6} duration={3} /> : '0'}
                 </h2>
                 <p className='mt-2 text-dark_black/60 dark:text-white/60'>
                   Years of Experience
@@ -82,10 +82,10 @@ function Insight() {
               <div className='relative 2xl:px-24 px-16 md:py-8 py-4'>
                 <h2 className='2xl:text-9xl md:text-7xl text-5xl'>
                   <sup>+</sup>
-                  {inView ? <CountUp start={0} end={10} duration={3} /> : '0'}
+                  {inView ? <CountUp start={0} end={80} duration={3} /> : '0'}
                 </h2>
                 <p className='mt-2 text-dark_black/60 dark:text-white/60'>
-                  Personal Projects
+                  Test Coverage Target
                 </p>
               </div>
             </div>

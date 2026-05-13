@@ -33,7 +33,7 @@ function Collaborate() {
                 <p className='dark:text-dark_black'>
                   I’m always open to exciting opportunities, collaborations, 
                   or just connecting with like-minded professionals. Whether you’re 
-                  looking to hire a frontend developer, discuss a project idea, 
+                  looking for a backend-focused full stack engineer, discuss a project idea, 
                   or simply exchange insights, I’d love to hear from you.
                 </p>
               </div>
